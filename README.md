@@ -1,82 +1,62 @@
-# Shrinzo for Mac
+# Shrinzo – Free photo compressor for Mac
 
-### Smaller photos. More space. Complete privacy.
+Reduce image size for an upload form, resize a folder of photos for a website or convert HEIC to JPG. Shrinzo compresses photos offline on macOS and saves new copies. Your originals stay untouched.
 
-Shrinzo is a lightweight, native macOS application
-for compressing and resizing photos in batches.
+**[Download free for Mac · v1.5.2 Universal DMG](https://github.com/TariqShohag/Shrinzo/releases/download/v1.5.2/Shrinzo-1.5.2-Universal.dmg)** &nbsp; · &nbsp; [Latest release and installation notes](https://github.com/TariqShohag/Shrinzo/releases/latest)
 
-Your photos stay on your Mac.
+**macOS 13 Ventura or later · Apple silicon and Intel · 891 KB**  
+Free includes up to 10 photos per batch and one custom preset. No account required.
 
-[Download for Mac](https://github.com/TariqShohag/Shrinzo/releases/latest)
- ·
-[Upgrade to Pro](https://tariqulshohag.gumroad.com/l/shrinzo-pro)
+> **Before installing** — This build is ad hoc signed and has not been notarized by Apple. macOS may block it. Review [Apple’s guidance](https://support.apple.com/en-us/102445) and try Free on your Mac before purchasing.
 
-## Features
+![Illustration of the Shrinzo photo compressor on macOS, with a before-and-after preview and a batch of six photos](./shrinzo-mac.jpg)
 
-- Batch photo compression
-- Custom target file sizes
-- Adjustable image quality
-- Before and after comparison
-- Image resizing
-- JPEG, PNG and WebP export
-- Metadata removal
-- Custom presets
-- Compression history
-- Automatic update checks
-- Native Light and Dark Mode
-- No advertising or analytics
+## How to reduce image size on a Mac
 
-## Free vs Pro
+1. Open the DMG, drag Shrinzo into **Applications** and launch it from there.
+2. Drag in a photo or folder, or choose **Add Photos**.
+3. Pick **Target Size** for a file limit in KB or MB, or **Quality** to adjust compression visually.
+4. Drag the preview divider to check fine details. Choose a format and an **Output** folder, then click **Compress**.
+
+### Compress a JPG to a 200 KB or 500 KB target
+
+Choose **JPEG**, select **Target Size** and enter the limit in KB. If the image needs to be smaller, try **Auto-resize to meet the target size** in Settings. Check the exported file before submitting a form. Achievable sizes depend on the image and settings.
+
+### Convert HEIC to JPG or WebP
+
+Add your iPhone photos, select **JPEG** for broad compatibility or **WebP** for the web, then export copies together. Shrinzo opens JPEG, HEIC, PNG, WebP and TIFF. It exports JPEG, PNG and WebP.
+
+### Batch resize photos for a website
+
+Use **Resize** to choose the longest edge or a percentage. Save the settings as a preset for the next gallery. Enable **Remove metadata** and **Skip larger files** if you want smaller copies without embedded photo metadata.
+
+## Free and Pro
 
 | Feature | Free | Pro |
-|---|---|---|
-| Photos per batch | 10 | Unlimited |
+| --- | --- | --- |
+| Photos per export | Up to 10 | Unlimited |
 | Custom presets | 1 | Unlimited |
-| Target file size | Yes | Yes |
-| Image resizing | Yes | Yes |
-| Metadata removal | Yes | Yes |
-| Advanced batch tools | — | Yes |
-| Automatic update checks | Yes | Yes |
+| Quality, target size and before-and-after preview | Included | Included |
+| Resize, convert and remove metadata | Included | Included |
+| Sort by filename or file size | — | Included |
+| Clear exported items from the queue | — | Included |
+| Offline photo processing and automatic update checks | Included | Included |
 
-## Shrinzo Pro
+**Pro costs $9.99 once.** Supporter costs $19.99 once and includes the same features with an additional $10 toward development. Prices are in USD before applicable taxes.
 
-Unlock all features with a one-time purchase.
+[Get Shrinzo Pro on Gumroad](https://tariqulshohag.gumroad.com/l/shrinzo-pro) · Activate in the same app with **Get Pro**. No subscription.
 
-**$9.99 — No subscription.**
+## Privacy and updates
 
-[Get Shrinzo Pro](https://tariqulshohag.gumroad.com/l/shrinzo-pro)
+- Photo compression runs on your Mac. Shrinzo doesn’t upload photos for processing and includes no ads or third-party analytics.
+- Pro activation requires internet access. The key is saved in Mac Keychain. While Shrinzo is open, it checks your license with Gumroad at most once every 24 hours. A valid activation continues to work offline.
+- Free and Pro check GitHub for updates once a day while running. Turn off automatic checks in **Settings** or choose **Check for Updates…** manually. Downloads require your approval.
+- Upgrading from v1.5.1 or earlier? Install v1.5.2 manually to enable future update checks. See [v1.5.2 release notes](https://github.com/TariqShohag/Shrinzo/releases/tag/v1.5.2) for the checksum and upgrade details.
 
-## System Requirements
+## Help
 
-- macOS 13 Ventura or later
-- Apple silicon or Intel Mac
-- Universal application
+[Report a bug or request a feature](https://github.com/TariqShohag/Shrinzo/issues). For private purchase or activation help, reply to your Gumroad receipt. Keep license keys, payment information and personal photos out of public reports.
 
-## Installation
+This repository hosts official downloads and release notes. GitHub’s generated source archives contain the repository files. **Download the DMG to install Shrinzo.**
 
-1. Download the latest DMG from Releases.
-2. Open the downloaded disk image.
-3. Drag Shrinzo into Applications.
-4. Launch Shrinzo.
-
-This build is ad hoc signed and has not been notarized
-by Apple. macOS may block installation.
-
-## Privacy
-
-Photo processing happens locally on your Mac.
-
-Internet access is used for software update checks
-and Pro license verification.
-
-## Support
-
-For bug reports and feature requests, please use
-GitHub Issues. Never include private license keys.
-
-## Developer
-
-Developed by Tariqul Islam Shohag.
-
-Copyright © 2026 Tariqul Islam Shohag.
-All rights reserved.
+Developed by Tariqul Islam Shohag. © 2026 Tariqul Islam Shohag. All rights reserved.
