@@ -2,16 +2,22 @@
 
 Reduce image size for an upload form, resize a folder of photos for a website or convert HEIC to JPG. Shrinzo compresses photos offline on macOS and saves new copies. Your originals stay untouched.
 
-**[Download free for Mac · v1.6.0 Universal DMG](https://github.com/TariqShohag/Shrinzo/releases/download/v1.6.0/Shrinzo-1.6.0-Universal.dmg)** &nbsp; · &nbsp; [Latest release and installation notes](https://github.com/TariqShohag/Shrinzo/releases/latest)
+**[Download free for Mac · v1.6.1 Universal DMG](https://github.com/TariqShohag/Shrinzo/releases/download/v1.6.1/Shrinzo-1.6.1-Universal.dmg)** &nbsp; · &nbsp; [Latest release and installation notes](https://github.com/TariqShohag/Shrinzo/releases/latest)
 
-**macOS 13 Ventura or later · Apple silicon and Intel · 942 KB**  
+**macOS 13 Ventura or later · Apple silicon and Intel · 946 KB**  
 Free includes up to 10 photos per batch and one custom preset. No account required.
 
 > **Before installing** — This build is ad hoc signed and has not been notarized by Apple. macOS may block it. Review [Apple’s guidance](https://support.apple.com/en-us/102445) and try Free on your Mac before purchasing.
 
-![Shrinzo 1.6.0 free offline photo compressor for Mac showing the Preview and Files tabs, JPEG quality controls and a six-photo batch](./shrinzo-mac.jpg)
+![Shrinzo 1.6.1 free offline photo compressor for Mac showing the Preview and Files tabs, JPEG quality controls and a six-photo batch](./shrinzo-mac.jpg)
 
-## What’s new in Shrinzo 1.6.0
+## What’s new in Shrinzo 1.6.1
+
+- Startup and daily Pro checks now use Keychain without requesting password dialogs.
+- If macOS blocks a saved receipt after an update, open **Pro…** or **Get Pro**, then click **Restore Pro**. Only this action can request Keychain access. The receipt and integrity key are separate items, so macOS may ask about both.
+- You can stay on Free without granting access. Your existing purchase, photos, settings and presets remain intact.
+
+If a new build needs permission again, use Restore Pro on that build. This release does not change your Keychain access rules or move your license key outside Keychain.
 
 Switch between **Preview** and **Files** above the filmstrip or press **⌘L**. The new teal icon, grouped compression controls and refreshed History and Pro windows support both light and dark mode. Settings now has separate **Export** and **Updates** tabs.
 
@@ -57,7 +63,7 @@ Use **Resize** to choose the longest edge or a percentage. Save the settings as 
 - Photo compression runs on your Mac. Shrinzo doesn’t upload photos for processing and includes no ads or third-party analytics.
 - Pro activation requires internet access. The key is saved in Mac Keychain. While Shrinzo is open, it checks your license with Gumroad at most once every 24 hours. A valid activation continues to work offline.
 - Free and Pro check GitHub for updates once a day while running. Turn off automatic checks in **Settings → Updates** or choose **Check for Updates…** manually. Downloads require your approval.
-- In v1.5.2, choose **Shrinzo → Check for Updates…** and follow the prompts. Install manually from older versions. See [v1.6.0 release notes](https://github.com/TariqShohag/Shrinzo/releases/tag/v1.6.0) for the checksum and upgrade details.
+- In v1.5.2 or later, choose **Shrinzo → Check for Updates…** and follow the prompts. Install manually from older versions. See [v1.6.1 release notes](https://github.com/TariqShohag/Shrinzo/releases/tag/v1.6.1) for the checksum and upgrade details.
 
 ## Help
 
