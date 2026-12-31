@@ -2,14 +2,20 @@
 
 Reduce image size for an upload form, resize a folder of photos for a website or convert HEIC to JPG. Shrinzo compresses photos offline on macOS and saves new copies. Your originals stay untouched.
 
-**[Download free for Mac · v1.5.2 Universal DMG](https://github.com/TariqShohag/Shrinzo/releases/download/v1.5.2/Shrinzo-1.5.2-Universal.dmg)** &nbsp; · &nbsp; [Latest release and installation notes](https://github.com/TariqShohag/Shrinzo/releases/latest)
+**[Download free for Mac · v1.6.0 Universal DMG](https://github.com/TariqShohag/Shrinzo/releases/download/v1.6.0/Shrinzo-1.6.0-Universal.dmg)** &nbsp; · &nbsp; [Latest release and installation notes](https://github.com/TariqShohag/Shrinzo/releases/latest)
 
-**macOS 13 Ventura or later · Apple silicon and Intel · 891 KB**  
+**macOS 13 Ventura or later · Apple silicon and Intel · 942 KB**  
 Free includes up to 10 photos per batch and one custom preset. No account required.
 
 > **Before installing** — This build is ad hoc signed and has not been notarized by Apple. macOS may block it. Review [Apple’s guidance](https://support.apple.com/en-us/102445) and try Free on your Mac before purchasing.
 
-![Illustration of the Shrinzo photo compressor on macOS, with a before-and-after preview and a batch of six photos](./shrinzo-mac.jpg)
+![Shrinzo 1.6.0 free offline photo compressor for Mac showing the Preview and Files tabs, JPEG quality controls and a six-photo batch](./shrinzo-mac.jpg)
+
+## What’s new in Shrinzo 1.6.0
+
+Switch between **Preview** and **Files** above the filmstrip or press **⌘L**. The new teal icon, grouped compression controls and refreshed History and Pro windows support both light and dark mode. Settings now has separate **Export** and **Updates** tabs.
+
+[Visit the Shrinzo website](https://shrinzo-mac.miraz-n-x-de-7806.chatgpt.site/) · [Try the interactive browser demo](https://shrinzo-demo.miraz-n-x-de-7806.chatgpt.site/)
 
 ## How to reduce image size on a Mac
 
@@ -20,7 +26,7 @@ Free includes up to 10 photos per batch and one custom preset. No account requir
 
 ### Compress a JPG to a 200 KB or 500 KB target
 
-Choose **JPEG**, select **Target Size** and enter the limit in KB. If the image needs to be smaller, try **Auto-resize to meet the target size** in Settings. Check the exported file before submitting a form. Achievable sizes depend on the image and settings.
+Choose **JPEG**, select **Target Size** and enter the limit in KB. If the image needs to be smaller, try **Auto-resize to meet the target size** in **Settings → Export**. Check the exported file before submitting a form. Achievable sizes depend on the image and settings.
 
 ### Convert HEIC to JPG or WebP
 
@@ -50,8 +56,8 @@ Use **Resize** to choose the longest edge or a percentage. Save the settings as 
 
 - Photo compression runs on your Mac. Shrinzo doesn’t upload photos for processing and includes no ads or third-party analytics.
 - Pro activation requires internet access. The key is saved in Mac Keychain. While Shrinzo is open, it checks your license with Gumroad at most once every 24 hours. A valid activation continues to work offline.
-- Free and Pro check GitHub for updates once a day while running. Turn off automatic checks in **Settings** or choose **Check for Updates…** manually. Downloads require your approval.
-- Upgrading from v1.5.1 or earlier? Install v1.5.2 manually to enable future update checks. See [v1.5.2 release notes](https://github.com/TariqShohag/Shrinzo/releases/tag/v1.5.2) for the checksum and upgrade details.
+- Free and Pro check GitHub for updates once a day while running. Turn off automatic checks in **Settings → Updates** or choose **Check for Updates…** manually. Downloads require your approval.
+- In v1.5.2, choose **Shrinzo → Check for Updates…** and follow the prompts. Install manually from older versions. See [v1.6.0 release notes](https://github.com/TariqShohag/Shrinzo/releases/tag/v1.6.0) for the checksum and upgrade details.
 
 ## Help
 
